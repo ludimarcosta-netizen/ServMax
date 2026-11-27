@@ -1,0 +1,6 @@
+{
+  "name": "SERVMAX — Gestão para o seu negócio",
+  "description": "Sistema de gestão multi-segmento: vendas/PDV, estoque com variações, condicional, orçamentos, ordens de serviço, obras, compras, financeiro, funcionários e relatórios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
